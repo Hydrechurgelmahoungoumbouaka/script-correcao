@@ -1,4 +1,4 @@
-# ⚙️ script-correcao — Corretor Automático Universal para C
+# ⚙️ script-correcao — Automático Universal para C
 
 Ferramenta de linha de comando desenvolvida em **Shell Script (Bash)** para automatizar a compilação, validação de interfaces e correção de exercícios em **linguagem C** (ideal para disciplinas de Programação I e II na UFES).
 
