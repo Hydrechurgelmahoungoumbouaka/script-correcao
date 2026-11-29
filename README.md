@@ -31,9 +31,10 @@ script-correcao/
 Para utilizar o corretor de qualquer diretório do sistema através do comando `corrigir`:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/Hydrechurgelmahoungoumbouaka/script-correcao.git
 cd script-correcao
-sudo cp correcoa.sh /usr/local/bin/corrigir && sudo chmod +x /usr/local/bin/corrigir
+chmod +x correcao.sh
+./correcao.sh "Nome aluno"
 ```
 
 ## 💻 Como Usar
