@@ -9,10 +9,10 @@
  *
  * INSTRUÇÕES DE TESTE:
  * Crie arquivos de entrada (in) e saída (out) para testar o seu programa,
- * além de utilizar os casos de teste disponibilizados pelo professor.
+ * além de utilizar os casos de teste disponibilizados.
  *
  * ATENÇÃO:
- * É estritamente proibido alterar as interfaces/funções fornecidas pelo professor.
+ * É estritamente proibido alterar as interfaces/funções fornecidas.
  * Caso haja qualquer modificação nelas, o aluno receberá nota zero.
  */
 
