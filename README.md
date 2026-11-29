@@ -37,27 +37,6 @@ chmod +x correcao.sh
 ./correcao.sh "Nome aluno"
 ```
 
-## 💻 Como Usar
-
-Entre na pasta de qualquer exercício e execute:
-
-```bash
-# Modo interativo (solicita o nome do aluno)
-corrigir
-
-# Passando o nome do aluno direto no comando
-corrigir -a "Hydrech Mahoungou"
-
-# Definindo um tempo limite personalizado (ex: 3 segundos)
-corrigir -t 3
-
-# Limpando boletins (.txt/.csv) e logs antigos
-corrigir --limpar
-
-# Exibindo o menu de ajuda
-corrigir --help
-```
-
 ## 👨‍💻 Autor
 
 Desenvolvido por **Hydrech Mahoungou** — Departamento de Informática (UFES).
